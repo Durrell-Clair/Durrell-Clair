@@ -27,4 +27,5 @@ TypeScript · Next.js · React · Electron · Prisma · PostgreSQL · SQLite · 
 ## Contact
 
 - Site : [www.noeon.tech](https://www.noeon.tech)
+- LinkedIn : [Clair Durrell Moubitang](https://www.linkedin.com/in/clair-durrell-moubitang) · page [Noeon Technologies](https://www.linkedin.com/company/noeon-technologies)
 - E-mail : [contact@noeon.tech](mailto:contact@noeon.tech)
